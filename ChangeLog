@@ -1,0 +1,28 @@
+2014-05-15  Norbert Koch  <viteno@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.04 released.
+
+2014-05-15  Norbert Koch  <viteno@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.03 released.
+
+2014-05-13  Jerry James  <james@xemacs.org>
+
+	* .hgignore: New file.
+	* *.el: Restore CVS keyword expansions.
+	* cogre.texi: Ditto.
+
+2009-02-04  Norbert Koch  <viteno@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.02 released.
+
+	* package-info.in: Change the package name from cedet-common to cogre.
+
+2009-02-03  Norbert Koch  <viteno@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.01 released.
+
+2007-11-26  Mike Sperber  <mike@xemacs.org>
+
+	* Import cogre 0.5 from CEDET 1.0pre4.
+

@@ -1,0 +1,19 @@
+(cogre
+  (standards-version 1.1
+   version VERSION
+   author-version AUTHOR_VERSION
+   date DATE
+   build-date BUILD_DATE
+   maintainer MAINTAINER
+   distribution xemacs
+   priority low
+   category CATEGORY
+   dump nil
+   description "Graph editing mode."
+   filename FILENAME
+   md5sum MD5SUM
+   size SIZE
+   provides (cogre-mode cogre-uml cogre picture-hack uml-create wisent-dot-wy wisent-dot)
+   requires (REQUIRES)
+   type regular
+))
